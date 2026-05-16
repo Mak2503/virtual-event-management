@@ -203,7 +203,13 @@ See the source controllers in [src/controllers](src/controllers) and route wirin
 This project includes `jest` and `supertest` as dev-dependencies. If you have tests, run:
 
 ```bash
-npm test
+npm run test
+```
+
+For the coverage
+
+```bash
+npm run test:coverage
 ```
 
 Simple manual checks using `curl` (assumes server running on `http://localhost:3000`):
